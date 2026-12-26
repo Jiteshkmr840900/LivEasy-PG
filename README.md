@@ -11,20 +11,20 @@ Built with **React (Vite)** + **Spring Boot 3 (Java 21)** + **SQL (MySQL 8.0 / o
 Check username/password in `backend/src/main/resources/application.properties` (default `root` / `root`). Tables auto-create via JPA (`schema-mysql.sql` is also included for manual MySQL Workbench use).
 
 ```powershell
-cd C:\Users\jites\OneDrive\Desktop\Antigravity\Project\backend
+cd C:\Users\jites\OneDrive\Desktop\LivEasy-PG\backend
 mvn spring-boot:run
 ```
 
 ### Quick Test (Embedded SQL H2)
 ```powershell
-cd C:\Users\jites\OneDrive\Desktop\Antigravity\Project\backend
+cd C:\Users\jites\OneDrive\Desktop\LivEasy-PG\backend
 mvn spring-boot:run "-Dspring-boot.run.profiles=h2"
 ```
 
 ## 2. Run React Frontend (`:5173`)
 
 ```powershell
-cd C:\Users\jites\OneDrive\Desktop\Antigravity\Project\frontend
+cd C:\Users\jites\OneDrive\Desktop\LivEasy-PG\frontend
 npm install
 npm run dev
 ```
